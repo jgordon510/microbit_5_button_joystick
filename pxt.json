@@ -1,0 +1,23 @@
+{
+    "name": "pxt-joystick",
+    "version": "1.0.0",
+    "description": "5-button digital joystick extension for micro:bit",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "joystick.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "5.0.0",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj"
+}
